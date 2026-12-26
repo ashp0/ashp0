@@ -22,11 +22,7 @@ repos have the rest.
 
 ## Things I've built
 
-- **[Dendron](https://github.com/ashp0/Dendron)**: a writing app for Mac and
-  iPhone that opens and saves Scrivener projects. AppKit and SwiftUI on one
-  Objective-C core, synced through Git, with on-device dictation on iPhone.
-  On a 2013 Mac it opens a million-word project in 0.6 seconds. Source is
-  private; screenshots and a demo on request.
+- **Kyrism**: building a hyper-realistic Unreal Engine society world with flyable Su-57/Su-47 jets.
 - **[Malvon](https://github.com/ashp0/Malvon)**: a WebKit web browser for
   macOS, built alone before AI coding tools existed. I wrote its whole
   interface in AppKit code by hand, with no Interface Builder files, to keep
@@ -34,7 +30,7 @@ repos have the rest.
 - **[Second Sight](https://github.com/ashp0/SecondSight)**: 3rd place at
   HackerRivals Toronto (Aug 2026). Reads what an immigration consultant types
   through the macOS Accessibility API, reads the client's documents with
-  Amazon Textract, and warns when the two disagree.
+  
 - **[Drast](https://github.com/ashp0/Drast)**: a statically typed,
   indentation-scoped systems language that compiles to C++ for Arduino and
   other embedded targets, with a Rust-inspired ownership checker.
