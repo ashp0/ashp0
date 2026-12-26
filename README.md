@@ -22,7 +22,7 @@ repos have the rest.
 
 ## Things I've built
 
-- **Kyrism**: building a hyper-realistic Unreal Engine society world with flyable Su-57/Su-47 jets.
+- **Kyrism**: building a hyper-realistic Unreal Engine society world with flyable jets.
 - **[Malvon](https://github.com/ashp0/Malvon)**: a WebKit web browser for
   macOS, built alone before AI coding tools existed. I wrote its whole
   interface in AppKit code by hand, with no Interface Builder files, to keep
